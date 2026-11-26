@@ -223,3 +223,10 @@ digital, Blue Man Group: A New Holiday Surprise
 
 --- 2026-11-13 12:45:01 ---
 in-person, $40mobile
+
+--- 2026-11-26 14:37:58 ---
+in-person, Rhinoceros
+student, ?in-person
+Hiptix High, ?in-person
+Hiptix, ?in-person
+military, ?in-person
