@@ -233,3 +233,6 @@ military, ?in-person
 
 --- 2026-12-01 23:21:25 ---
 in-person, Dolly: A True Original Musical
+
+--- 2026-12-03 04:29:45 ---
+MTC35, $0college studentnyc only
