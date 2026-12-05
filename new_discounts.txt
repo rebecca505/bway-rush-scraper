@@ -239,3 +239,6 @@ MTC35, $0college studentnyc only
 
 --- 2026-12-04 05:40:38 ---
 MTC35, 30% offmilitary
+
+--- 2026-12-05 13:57:00 ---
+MTC35, $0NYC undergrads
