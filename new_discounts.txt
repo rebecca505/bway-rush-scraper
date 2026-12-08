@@ -242,3 +242,6 @@ MTC35, 30% offmilitary
 
 --- 2026-12-05 13:57:00 ---
 MTC35, $0NYC undergrads
+
+--- 2026-12-08 16:07:24 ---
+SELECT79, Warriors
